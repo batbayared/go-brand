@@ -1,0 +1,23 @@
+{
+  "name": "go-brand",
+  "template_type": "ecommerce",
+  "tone": "playful",
+  "language": "mn",
+  "languages": ["mn"],
+  "sections": ["hero", "product", "about", "contact"],
+  "client_portal_id": "R6uVBtHK1rwkmbOHm8EJc",
+  "erxes_endpoint": "https://go.next.erxes.io/gateway/graphql",
+  "erxes_app_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjbGllbnRQb3J0YWxJZCI6IlI2dVZCdEhLMXJ3a21iT0htOEVKYyIsImlhdCI6MTc3OTc5NDg1OH0.4MGpLCUzxgXY9a8vwHqo4uuDEyBzX0P8HmhK6PY-lfE",
+  "erxes_cms_id": "6a1ed6791919f0d968814bcd",
+  "color_hint": "yellow-black",
+  "extra_notes": "Go brand ecommerce website",
+  "deploy_target": "github",
+  "ui_source": "words",
+  "ui_source_ref": "Bold, energetic, modern ecommerce with black and yellow",
+  "design_strategy": "brand-first",
+  "reference_url": null,
+  "competitor_urls": [],
+  "delivery_types": ["delivery"],
+  "allow_guest": true,
+  "pos_token": "CHtH8HyHCwRUSCraJwp_w"
+}
